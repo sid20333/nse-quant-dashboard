@@ -1,15 +1,8 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 25.631221941795957,
+  "cash": 32.684514046413824,
   "holdings": {
-    "TORNTPHARM": {
-      "shares": 6.591028593286065,
-      "entry_price": 4612.007747802734,
-      "entry_atr": 101.9194045177046,
-      "peak": 5176.60009765625,
-      "entry_date": "2026-10-08"
-    },
     "AUROPHARMA": {
       "shares": 17.95835956410676,
       "entry_price": 1572.5552510986329,
@@ -42,7 +35,7 @@
       "shares": 18.178295559099865,
       "entry_price": 1717.272001098633,
       "entry_atr": 51.79385938718214,
-      "peak": 1832.300048828125,
+      "peak": 1839.0,
       "entry_date": "2026-11-17"
     },
     "ADANIENT": {
@@ -105,8 +98,15 @@
       "shares": 27.978030423726207,
       "entry_price": 914.119125,
       "entry_atr": 28.35911626131235,
-      "peak": 914.119125,
+      "peak": 962.0,
       "entry_date": "2026-12-04"
+    },
+    "MARICO": {
+      "shares": 34.56931691022906,
+      "entry_price": 943.413,
+      "entry_atr": 17.73062909411825,
+      "peak": 943.413,
+      "entry_date": "2026-12-07"
     }
   },
   "history": [
@@ -2202,6 +2202,13 @@
       "ret_pct": -9.55,
       "idx_ret_pct": 5.09,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-07 18:16 IST",
+      "nav": 453427.25,
+      "ret_pct": -9.31,
+      "idx_ret_pct": 5.91,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3750,10 +3757,23 @@
       "action": "BUY",
       "sym": "TECHM",
       "price": 912.75
+    },
+    {
+      "date": "2026-12-07",
+      "action": "SELL",
+      "sym": "TORNTPHARM",
+      "price": 4970.0,
+      "reason": "trail_stop",
+      "ret_pct": 7.76
+    },
+    {
+      "date": "2026-12-07",
+      "action": "BUY",
+      "sym": "MARICO",
+      "price": 942.0
     }
   ],
   "cooldown": {
-    "BANDHANBNK": "2026-12-04",
-    "BAJAJ-AUTO": "2026-12-04"
+    "TORNTPHARM": "2026-12-07"
   }
 }

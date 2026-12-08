@@ -1,7 +1,7 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 32.684514046413824,
+  "cash": 26.779644327267306,
   "holdings": {
     "AUROPHARMA": {
       "shares": 17.95835956410676,
@@ -14,7 +14,7 @@
       "shares": 4.59127275682325,
       "entry_price": 6152.2145,
       "entry_atr": 268.6808643244725,
-      "peak": 7450.0,
+      "peak": 7495.0,
       "entry_date": "2026-10-23"
     },
     "ABCAPITAL": {
@@ -35,15 +35,8 @@
       "shares": 18.178295559099865,
       "entry_price": 1717.272001098633,
       "entry_atr": 51.79385938718214,
-      "peak": 1839.0,
+      "peak": 1966.0,
       "entry_date": "2026-11-17"
-    },
-    "ADANIENT": {
-      "shares": 10.486795480024858,
-      "entry_price": 2688.226251098633,
-      "entry_atr": 74.96626677359784,
-      "peak": 2709.0,
-      "entry_date": "2026-11-18"
     },
     "SAIL": {
       "shares": 208.17520831165245,
@@ -70,7 +63,7 @@
       "shares": 5.476262132026217,
       "entry_price": 4722.0725,
       "entry_atr": 121.44804371940104,
-      "peak": 4722.0725,
+      "peak": 4817.0,
       "entry_date": "2026-11-30"
     },
     "ADANIPORTS": {
@@ -91,7 +84,7 @@
       "shares": 73.19304755958252,
       "entry_price": 349.07281277465825,
       "entry_atr": 10.351519653931877,
-      "peak": 355.8999938964844,
+      "peak": 357.29998779296875,
       "entry_date": "2026-12-04"
     },
     "TECHM": {
@@ -107,6 +100,13 @@
       "entry_atr": 17.73062909411825,
       "peak": 943.413,
       "entry_date": "2026-12-07"
+    },
+    "TORNTPHARM": {
+      "shares": 5.400495014889948,
+      "entry_price": 4947.91075,
+      "entry_atr": 106.79035976413013,
+      "peak": 4947.91075,
+      "entry_date": "2026-12-08"
     }
   },
   "history": [
@@ -2209,6 +2209,13 @@
       "ret_pct": -9.31,
       "idx_ret_pct": 5.91,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-08 19:28 IST",
+      "nav": 456647.22,
+      "ret_pct": -8.67,
+      "idx_ret_pct": 5.98,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3771,9 +3778,23 @@
       "action": "BUY",
       "sym": "MARICO",
       "price": 942.0
+    },
+    {
+      "date": "2026-12-08",
+      "action": "SELL",
+      "sym": "ADANIENT",
+      "price": 2558.5,
+      "reason": "init_stop",
+      "ret_pct": -4.83
+    },
+    {
+      "date": "2026-12-08",
+      "action": "BUY",
+      "sym": "TORNTPHARM",
+      "price": 4940.5
     }
   ],
   "cooldown": {
-    "TORNTPHARM": "2026-12-07"
+    "ADANIENT": "2026-12-08"
   }
 }

@@ -2223,6 +2223,13 @@
       "ret_pct": -9.06,
       "idx_ret_pct": 6.05,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-10 23:16 IST",
+      "nav": 451584.6,
+      "ret_pct": -9.68,
+      "idx_ret_pct": 5.16,
+      "positions": 15
     }
   ],
   "trades": [

@@ -14,7 +14,7 @@
       "shares": 4.59127275682325,
       "entry_price": 6152.2145,
       "entry_atr": 268.6808643244725,
-      "peak": 7534.0,
+      "peak": 7550.0,
       "entry_date": "2026-10-23"
     },
     "ABCAPITAL": {
@@ -28,7 +28,7 @@
       "shares": 7.812430390397974,
       "entry_price": 3586.2712521972658,
       "entry_atr": 129.30433883712936,
-      "peak": 3812.0,
+      "peak": 3815.0,
       "entry_date": "2026-11-16"
     },
     "BHARATFORG": {
@@ -91,7 +91,7 @@
       "shares": 34.56931691022906,
       "entry_price": 943.413,
       "entry_atr": 17.73062909411825,
-      "peak": 953.0999755859375,
+      "peak": 955.0,
       "entry_date": "2026-12-07"
     },
     "TORNTPHARM": {
@@ -2264,6 +2264,13 @@
       "nav": 452632.41,
       "ret_pct": -9.47,
       "idx_ret_pct": 4.74,
+      "positions": 15
+    },
+    {
+      "ts": "2026-12-17 21:27 IST",
+      "nav": 452721.52,
+      "ret_pct": -9.46,
+      "idx_ret_pct": 4.8,
       "positions": 15
     }
   ],

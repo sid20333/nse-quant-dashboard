@@ -1,7 +1,7 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 26.779644327267306,
+  "cash": 33.2601958153391,
   "holdings": {
     "AUROPHARMA": {
       "shares": 17.95835956410676,
@@ -14,7 +14,7 @@
       "shares": 4.59127275682325,
       "entry_price": 6152.2145,
       "entry_atr": 268.6808643244725,
-      "peak": 7495.0,
+      "peak": 7534.0,
       "entry_date": "2026-10-23"
     },
     "ABCAPITAL": {
@@ -28,7 +28,7 @@
       "shares": 7.812430390397974,
       "entry_price": 3586.2712521972658,
       "entry_atr": 129.30433883712936,
-      "peak": 3770.0,
+      "peak": 3812.0,
       "entry_date": "2026-11-16"
     },
     "BHARATFORG": {
@@ -66,13 +66,6 @@
       "peak": 4817.0,
       "entry_date": "2026-11-30"
     },
-    "ADANIPORTS": {
-      "shares": 18.2779000392284,
-      "entry_price": 1870.4013755493165,
-      "entry_atr": 48.12882687483505,
-      "peak": 1925.800048828125,
-      "entry_date": "2026-12-02"
-    },
     "TVSMOTOR": {
       "shares": 6.108482998304554,
       "entry_price": 4437.446004394532,
@@ -105,8 +98,15 @@
       "shares": 5.400495014889948,
       "entry_price": 4947.91075,
       "entry_atr": 106.79035976413013,
-      "peak": 5168.5,
+      "peak": 5188.5,
       "entry_date": "2026-12-08"
+    },
+    "PNB": {
+      "shares": 229.58197113293576,
+      "entry_price": 144.55650633239748,
+      "entry_atr": 4.082058744655104,
+      "peak": 144.55650633239748,
+      "entry_date": "2026-12-17"
     }
   },
   "history": [
@@ -2258,6 +2258,13 @@
       "ret_pct": -9.46,
       "idx_ret_pct": 4.81,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-17 14:49 IST",
+      "nav": 452632.41,
+      "ret_pct": -9.47,
+      "idx_ret_pct": 4.74,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3834,7 +3841,23 @@
       "action": "BUY",
       "sym": "TORNTPHARM",
       "price": 4940.5
+    },
+    {
+      "date": "2026-12-17",
+      "action": "SELL",
+      "sym": "ADANIPORTS",
+      "price": 1823.7,
+      "reason": "trail_stop",
+      "ret_pct": -2.5
+    },
+    {
+      "date": "2026-12-17",
+      "action": "BUY",
+      "sym": "PNB",
+      "price": 144.34
     }
   ],
-  "cooldown": {}
+  "cooldown": {
+    "ADANIPORTS": "2026-12-17"
+  }
 }

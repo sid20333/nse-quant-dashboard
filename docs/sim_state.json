@@ -1,7 +1,7 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 33.2601958153391,
+  "cash": 32.955204784120724,
   "holdings": {
     "AUROPHARMA": {
       "shares": 17.95835956410676,
@@ -15,13 +15,6 @@
       "entry_price": 6152.2145,
       "entry_atr": 268.6808643244725,
       "peak": 7550.0,
-      "entry_date": "2026-10-23"
-    },
-    "ABCAPITAL": {
-      "shares": 81.47333663104958,
-      "entry_price": 346.8695311126709,
-      "entry_atr": 10.26242315158493,
-      "peak": 427.1499938964844,
       "entry_date": "2026-10-23"
     },
     "SIEMENS": {
@@ -107,6 +100,13 @@
       "entry_atr": 4.082058744655104,
       "peak": 148.33999633789062,
       "entry_date": "2026-12-17"
+    },
+    "ADANIPORTS": {
+      "shares": 18.09035351764496,
+      "entry_price": 1817.7225,
+      "entry_atr": 38.962768431915435,
+      "peak": 1817.7225,
+      "entry_date": "2026-12-21"
     }
   },
   "history": [
@@ -2286,6 +2286,13 @@
       "ret_pct": -8.89,
       "idx_ret_pct": 5.1,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-21 15:39 IST",
+      "nav": 449581.88,
+      "ret_pct": -10.08,
+      "idx_ret_pct": 4.3,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3876,7 +3883,23 @@
       "action": "BUY",
       "sym": "PNB",
       "price": 144.34
+    },
+    {
+      "date": "2026-12-21",
+      "action": "SELL",
+      "sym": "ABCAPITAL",
+      "price": 405.3,
+      "reason": "trail_stop",
+      "ret_pct": 16.85
+    },
+    {
+      "date": "2026-12-21",
+      "action": "BUY",
+      "sym": "ADANIPORTS",
+      "price": 1815.0
     }
   ],
-  "cooldown": {}
+  "cooldown": {
+    "ABCAPITAL": "2026-12-21"
+  }
 }

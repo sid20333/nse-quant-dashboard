@@ -2293,6 +2293,13 @@
       "ret_pct": -10.08,
       "idx_ret_pct": 4.3,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-22 01:23 IST",
+      "nav": 449581.88,
+      "ret_pct": -10.08,
+      "idx_ret_pct": 5.1,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3899,7 +3906,5 @@
       "price": 1815.0
     }
   ],
-  "cooldown": {
-    "ABCAPITAL": "2026-12-21"
-  }
+  "cooldown": {}
 }

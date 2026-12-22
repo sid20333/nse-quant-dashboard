@@ -1,13 +1,13 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 32.955204784120724,
+  "cash": 27.920332894678722,
   "holdings": {
     "AUROPHARMA": {
       "shares": 17.95835956410676,
       "entry_price": 1572.5552510986329,
       "entry_atr": 44.561266647493156,
-      "peak": 1945.0,
+      "peak": 1954.800048828125,
       "entry_date": "2026-10-21"
     },
     "ABB": {
@@ -31,26 +31,12 @@
       "peak": 1979.800048828125,
       "entry_date": "2026-11-17"
     },
-    "SAIL": {
-      "shares": 208.17520831165245,
-      "entry_price": 161.201446723938,
-      "entry_atr": 5.446626436915575,
-      "peak": 163.9499969482422,
-      "entry_date": "2026-11-26"
-    },
     "INDHOTEL": {
       "shares": 34.306749978564405,
       "entry_price": 886.1271877746583,
       "entry_atr": 23.00173656681802,
       "peak": 921.0,
       "entry_date": "2026-11-27"
-    },
-    "ASHOKLEY": {
-      "shares": 169.4572392883675,
-      "entry_price": 152.4483312225342,
-      "entry_atr": 5.551106883579926,
-      "peak": 152.5,
-      "entry_date": "2026-11-30"
     },
     "TITAN": {
       "shares": 5.476262132026217,
@@ -107,6 +93,20 @@
       "entry_atr": 38.962768431915435,
       "peak": 1817.7225,
       "entry_date": "2026-12-21"
+    },
+    "APOLLOHOSP": {
+      "shares": 2.8887576665233503,
+      "entry_price": 9634.43,
+      "entry_atr": 159.78720322079025,
+      "peak": 9634.43,
+      "entry_date": "2026-12-22"
+    },
+    "PETRONET": {
+      "shares": 82.59394183175003,
+      "entry_price": 337.30518777465824,
+      "entry_atr": 8.813449280423548,
+      "peak": 337.30518777465824,
+      "entry_date": "2026-12-22"
     }
   },
   "history": [
@@ -2300,6 +2300,13 @@
       "ret_pct": -10.08,
       "idx_ret_pct": 5.1,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-22 15:22 IST",
+      "nav": 447769.63,
+      "ret_pct": -10.45,
+      "idx_ret_pct": 3.78,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3904,7 +3911,38 @@
       "action": "BUY",
       "sym": "ADANIPORTS",
       "price": 1815.0
+    },
+    {
+      "date": "2026-12-22",
+      "action": "SELL",
+      "sym": "SAIL",
+      "price": 153.02,
+      "reason": "init_stop",
+      "ret_pct": -5.08
+    },
+    {
+      "date": "2026-12-22",
+      "action": "SELL",
+      "sym": "ASHOKLEY",
+      "price": 142.04,
+      "reason": "init_stop",
+      "ret_pct": -6.83
+    },
+    {
+      "date": "2026-12-22",
+      "action": "BUY",
+      "sym": "APOLLOHOSP",
+      "price": 9620.0
+    },
+    {
+      "date": "2026-12-22",
+      "action": "BUY",
+      "sym": "PETRONET",
+      "price": 336.8
     }
   ],
-  "cooldown": {}
+  "cooldown": {
+    "SAIL": "2026-12-22",
+    "ASHOKLEY": "2026-12-22"
+  }
 }

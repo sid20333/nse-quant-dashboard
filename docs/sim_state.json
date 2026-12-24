@@ -1,7 +1,7 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 27.920332894678722,
+  "cash": 29.125779856436566,
   "holdings": {
     "AUROPHARMA": {
       "shares": 17.95835956410676,
@@ -14,7 +14,7 @@
       "shares": 4.59127275682325,
       "entry_price": 6152.2145,
       "entry_atr": 268.6808643244725,
-      "peak": 7553.0,
+      "peak": 7578.0,
       "entry_date": "2026-10-23"
     },
     "SIEMENS": {
@@ -23,13 +23,6 @@
       "entry_atr": 129.30433883712936,
       "peak": 3815.0,
       "entry_date": "2026-11-16"
-    },
-    "BHARATFORG": {
-      "shares": 18.178295559099865,
-      "entry_price": 1717.272001098633,
-      "entry_atr": 51.79385938718214,
-      "peak": 1979.800048828125,
-      "entry_date": "2026-11-17"
     },
     "INDHOTEL": {
       "shares": 34.306749978564405,
@@ -57,13 +50,6 @@
       "entry_price": 349.07281277465825,
       "entry_atr": 10.351519653931877,
       "peak": 357.29998779296875,
-      "entry_date": "2026-12-04"
-    },
-    "TECHM": {
-      "shares": 27.978030423726207,
-      "entry_price": 914.119125,
-      "entry_atr": 28.35911626131235,
-      "peak": 970.2000122070312,
       "entry_date": "2026-12-04"
     },
     "MARICO": {
@@ -105,8 +91,22 @@
       "shares": 82.59394183175003,
       "entry_price": 337.30518777465824,
       "entry_atr": 8.813449280423548,
-      "peak": 337.45001220703125,
+      "peak": 339.45001220703125,
       "entry_date": "2026-12-22"
+    },
+    "SAIL": {
+      "shares": 189.64844961255014,
+      "entry_price": 153.0892906112671,
+      "entry_atr": 3.6089467945829075,
+      "peak": 153.0892906112671,
+      "entry_date": "2026-12-24"
+    },
+    "BAJAJ-AUTO": {
+      "shares": 2.791865671122779,
+      "entry_price": 10409.591,
+      "entry_atr": 208.44037165029073,
+      "peak": 10409.591,
+      "entry_date": "2026-12-24"
     }
   },
   "history": [
@@ -2328,6 +2328,13 @@
       "ret_pct": -10.38,
       "idx_ret_pct": 4.21,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-24 15:24 IST",
+      "nav": 444858.27,
+      "ret_pct": -11.03,
+      "idx_ret_pct": 3.2,
+      "positions": 15
     }
   ],
   "trades": [
@@ -3960,7 +3967,38 @@
       "action": "BUY",
       "sym": "PETRONET",
       "price": 336.8
+    },
+    {
+      "date": "2026-12-24",
+      "action": "SELL",
+      "sym": "BHARATFORG",
+      "price": 1838.0,
+      "reason": "trail_stop",
+      "ret_pct": 7.03
+    },
+    {
+      "date": "2026-12-24",
+      "action": "SELL",
+      "sym": "TECHM",
+      "price": 891.15,
+      "reason": "trail_stop",
+      "ret_pct": -2.51
+    },
+    {
+      "date": "2026-12-24",
+      "action": "BUY",
+      "sym": "SAIL",
+      "price": 152.86
+    },
+    {
+      "date": "2026-12-24",
+      "action": "BUY",
+      "sym": "BAJAJ-AUTO",
+      "price": 10394.0
     }
   ],
-  "cooldown": {}
+  "cooldown": {
+    "BHARATFORG": "2026-12-24",
+    "TECHM": "2026-12-24"
+  }
 }

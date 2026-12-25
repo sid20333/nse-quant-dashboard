@@ -2342,6 +2342,13 @@
       "ret_pct": -10.99,
       "idx_ret_pct": 3.22,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-25 15:26 IST",
+      "nav": 445064.87,
+      "ret_pct": -10.99,
+      "idx_ret_pct": 3.22,
+      "positions": 15
     }
   ],
   "trades": [
@@ -4004,8 +4011,5 @@
       "price": 10394.0
     }
   ],
-  "cooldown": {
-    "BHARATFORG": "2026-12-24",
-    "TECHM": "2026-12-24"
-  }
+  "cooldown": {}
 }

@@ -14,7 +14,7 @@
       "shares": 4.59127275682325,
       "entry_price": 6152.2145,
       "entry_atr": 268.6808643244725,
-      "peak": 7578.0,
+      "peak": 7650.0,
       "entry_date": "2026-10-23"
     },
     "SIEMENS": {
@@ -2362,6 +2362,13 @@
       "nav": 446591.63,
       "ret_pct": -10.68,
       "idx_ret_pct": 3.63,
+      "positions": 15
+    },
+    {
+      "ts": "2026-12-29 15:59 IST",
+      "nav": 445780.34,
+      "ret_pct": -10.84,
+      "idx_ret_pct": 3.2,
       "positions": 15
     }
   ],

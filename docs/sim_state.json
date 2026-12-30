@@ -1,7 +1,7 @@
 {
   "start": "2026-07-06",
   "idx_start": 25301.900390625,
-  "cash": 29.125779856436566,
+  "cash": 26.96624642788447,
   "holdings": {
     "AUROPHARMA": {
       "shares": 17.95835956410676,
@@ -28,7 +28,7 @@
       "shares": 34.306749978564405,
       "entry_price": 886.1271877746583,
       "entry_atr": 23.00173656681802,
-      "peak": 921.0,
+      "peak": 925.9500122070312,
       "entry_date": "2026-11-27"
     },
     "TITAN": {
@@ -94,19 +94,19 @@
       "peak": 343.3999938964844,
       "entry_date": "2026-12-22"
     },
-    "SAIL": {
-      "shares": 189.64844961255014,
-      "entry_price": 153.0892906112671,
-      "entry_atr": 3.6089467945829075,
-      "peak": 153.0892906112671,
-      "entry_date": "2026-12-24"
-    },
     "BAJAJ-AUTO": {
       "shares": 2.791865671122779,
       "entry_price": 10409.591,
       "entry_atr": 208.44037165029073,
       "peak": 10409.591,
       "entry_date": "2026-12-24"
+    },
+    "BHARATFORG": {
+      "shares": 14.961053929453183,
+      "entry_price": 1798.4937489013673,
+      "entry_atr": 51.871824082973845,
+      "peak": 1798.4937489013673,
+      "entry_date": "2026-12-30"
     }
   },
   "history": [
@@ -2377,6 +2377,13 @@
       "ret_pct": -10.84,
       "idx_ret_pct": 3.2,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-30 15:52 IST",
+      "nav": 445785.0,
+      "ret_pct": -10.84,
+      "idx_ret_pct": 2.37,
+      "positions": 15
     }
   ],
   "trades": [
@@ -4037,7 +4044,23 @@
       "action": "BUY",
       "sym": "BAJAJ-AUTO",
       "price": 10394.0
+    },
+    {
+      "date": "2026-12-30",
+      "action": "SELL",
+      "sym": "SAIL",
+      "price": 142.48,
+      "reason": "init_stop",
+      "ret_pct": -6.93
+    },
+    {
+      "date": "2026-12-30",
+      "action": "BUY",
+      "sym": "BHARATFORG",
+      "price": 1795.8
     }
   ],
-  "cooldown": {}
+  "cooldown": {
+    "SAIL": "2026-12-30"
+  }
 }

@@ -2398,6 +2398,13 @@
       "ret_pct": -10.49,
       "idx_ret_pct": 3.32,
       "positions": 15
+    },
+    {
+      "ts": "2026-12-31 23:30 IST",
+      "nav": 447544.21,
+      "ret_pct": -10.49,
+      "idx_ret_pct": 3.32,
+      "positions": 15
     }
   ],
   "trades": [
